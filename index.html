@@ -116,7 +116,8 @@ section{padding:72px 0}
 .hosts .and{color:var(--muted);font-size:13px}
 .invite-line{color:var(--muted);font-size:13.5px;margin-top:14px;line-height:1.8}
 .person{margin-top:22px}
-.person .en{font-size:38px;color:var(--mauve-deep);line-height:1.1}
+.person .en{font-size:clamp(30px,8.6vw,40px);color:var(--mauve-deep);line-height:1.15;text-wrap:balance}
+.person .en span{white-space:nowrap}
 .person .full{font-size:16px;color:var(--plum);font-weight:400}
 .person .role{font-family:'Josefin Sans';letter-spacing:.24em;font-size:10px;color:var(--muted);text-transform:uppercase;margin-top:2px}
 .infinity{width:62px;margin:16px auto 0;color:var(--mauve)}
@@ -229,7 +230,7 @@ body.opened .music{opacity:1;pointer-events:auto}
 .totop{position:fixed;right:16px;bottom:18px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);border:1px solid var(--line);color:var(--plum);display:grid;place-items:center;text-decoration:none;box-shadow:0 6px 18px rgba(92,65,72,.15);opacity:0;pointer-events:none;transition:opacity .3s;z-index:20}
 .totop.show{opacity:1;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-@media (max-width:560px){.sec-head h2{font-size:32px}.person .en{font-size:34px}}
+@media (max-width:560px){.sec-head h2{font-size:32px}}
 </style>
 </head>
 <body class="locked">
@@ -310,9 +311,9 @@ body.opened .music{opacity:1;pointer-events:auto}
       <div class="couple-txt">
         <div class="hosts"><div>นายไชยยศ สินเจริญกุล<br>นางวันเพ็ญ ตั้งคำ</div><div class="and">และ</div><div>นายนพดล สินไชย<br>นางสมศิริ สินไชย</div></div>
         <p class="invite-line">มีความยินดีขอเรียนเชิญท่านเพื่อเป็นเกียรติในงานเลี้ยงรับรอง<br>เนื่องในพิธีฉลองมงคลสมรส ระหว่าง</p>
-        <div class="person"><div class="en script">Chayanee</div><div class="sur">Chayanee Sincharoenkul</div><div class="full">นางสาวชญานี สินเจริญกุล</div><div class="role">คุณไหม · The Bride</div></div>
+        <div class="person"><div class="en script">Chayanee <span>Sincharoenkul</span></div><div class="full">นางสาวชญานี สินเจริญกุล</div><div class="role">คุณไหม · The Bride</div></div>
         <svg class="infinity" viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 15c-6-8-12-11-18-9a9 9 0 0 0 0 18c6 2 12-1 18-9s12-11 18-9a9 9 0 0 1 0 18c-6 2-12-1-18-9z"/></svg>
-        <div class="person"><div class="en script">Chirawat</div><div class="sur">Chirawat Sinchai</div><div class="full">นายจิรวัสส์ สินไชย</div><div class="role">คุณฮาล์ฟ · The Groom</div></div>
+        <div class="person"><div class="en script">Chirawat <span>Sinchai</span></div><div class="full">นายจิรวัสส์ สินไชย</div><div class="role">คุณฮาล์ฟ · The Groom</div></div>
         <div class="hash">#HalfOfMai</div>
       </div>
     </div>
